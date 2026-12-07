@@ -5,7 +5,7 @@
   "description": "Visa rules, official form questions and government portal status. Free tools need no sign-in.",
   "version": "1.0.0",
   "websiteUrl": "https://viza.it.com/developers",
-  "repository": { "url": "https://github.com/Nanan-Holdings/viza-mcp", "source": "github" },
+  "repository": { "url": "https://github.com/Kelin-Studio/viza-mcp", "source": "github" },
   "icons": [
     { "src": "https://viza.it.com/apple-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
   ],

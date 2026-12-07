@@ -8,7 +8,7 @@
     "url": "https://viza.it.com"
   },
   "homepage": "https://viza.it.com/developers",
-  "repository": "https://github.com/Nanan-Holdings/viza-mcp",
+  "repository": "https://github.com/Kelin-Studio/viza-mcp",
   "license": "MIT",
   "keywords": ["visa", "arrival-card", "travel", "immigration", "tdac", "mdac", "e-visa", "forms", "mcp"],
   "extensions": {

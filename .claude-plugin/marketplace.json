@@ -1,0 +1,16 @@
+{
+  "name": "viza",
+  "owner": { "name": "VIZA", "url": "https://viza.it.com" },
+  "metadata": {
+    "description": "VIZA visa rules, official form questions and government portal status for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "viza",
+      "source": "./",
+      "description": "Visa rules, official form questions and government portal status for Asian and other destinations. Remote MCP server, no sign-in for the free tools.",
+      "category": "travel",
+      "homepage": "https://viza.it.com/developers"
+    }
+  ]
+}
