@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "viza": {
+      "type": "http",
+      "url": "https://viza.it.com/mcp"
+    }
+  }
+}

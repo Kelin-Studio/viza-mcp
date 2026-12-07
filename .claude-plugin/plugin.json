@@ -1,0 +1,11 @@
+{
+  "name": "viza",
+  "version": "1.0.0",
+  "description": "Visa rules, official form questions and government portal status. Remote MCP server, no sign-in for the free tools.",
+  "homepage": "https://viza.it.com/developers",
+  "repository": "https://github.com/Nanan-Holdings/viza-mcp",
+  "license": "MIT",
+  "mcpServers": {
+    "viza": { "type": "http", "url": "https://viza.it.com/mcp" }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.it.viza/mcp",
+  "title": "VIZA",
+  "description": "Visa rules, official form questions and government portal status. Free tools need no sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://viza.it.com/developers",
+  "repository": { "url": "https://github.com/Nanan-Holdings/viza-mcp", "source": "github" },
+  "icons": [
+    { "src": "https://viza.it.com/apple-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://viza.it.com/mcp" }
+  ]
+}

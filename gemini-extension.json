@@ -1,0 +1,11 @@
+{
+  "name": "viza",
+  "version": "1.0.0",
+  "description": "Visa rules, official form questions and government portal status for Asian and other destinations. No sign-in for the free tools.",
+  "mcpServers": {
+    "viza": {
+      "httpUrl": "https://viza.it.com/mcp"
+    }
+  },
+  "contextFileName": "skills/viza/SKILL.md"
+}
