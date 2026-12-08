@@ -79,6 +79,22 @@ The commands above use the stable `release` branch.
 
 VIZA answers from rules its team has reviewed. When a route has not been reviewed yet, the answer says so and points to the official source instead of guessing. Border officers make the final decision.
 
+## Free tools (run locally, no account)
+
+A second, small MCP server in [`local/`](local) runs on your own machine. It makes no network calls and needs no VIZA account.
+
+```bash
+npx -y viza-local-mcp
+```
+
+| Tool | What it does |
+| --- | --- |
+| `schengen_stay_calculator` | Days used and left under the 90 in 180 rule from a list of stays, the next day you can enter, and the longest stay from a planned entry date |
+| `passport_validity_check` | Checks expiry and issue date against the validity rule of Schengen, Thailand, Singapore, Malaysia, Indonesia, Vietnam, the Philippines, China, India, Japan and the UK, or your own months |
+| `photo_spec_check` | Checks a passport or visa photo's shape, pixels, file size, print size and background colour against the US, Schengen, UK, China, India and Japan specs |
+
+These give indicative answers and name the authority to confirm with. For reviewed rules, official form questions and portal status, use the hosted server above. Run, test and rebuild instructions are in [`AGENTS.md`](AGENTS.md).
+
 ## Tools of the hosted server
 
 | Tool | Sign-in | What it does |

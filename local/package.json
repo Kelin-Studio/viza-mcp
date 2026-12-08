@@ -1,0 +1,32 @@
+{
+  "name": "viza-local-mcp",
+  "version": "1.0.0",
+  "description": "Free VIZA travel tools that run on your machine: Schengen 90/180 stay calculator, passport validity check, visa photo spec check. No account, no network calls.",
+  "license": "MIT",
+  "author": "VIZA <https://viza.it.com>",
+  "homepage": "https://viza.it.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kelin-Studio/viza-mcp.git",
+    "directory": "local"
+  },
+  "keywords": ["mcp", "mcp-server", "visa", "schengen", "passport", "travel", "immigration"],
+  "type": "module",
+  "bin": { "viza-local-mcp": "dist/index.js" },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
