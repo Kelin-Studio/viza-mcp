@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="https://glama.ai/mcp/servers/Kelin-Studio/viza-mcp"><img src="https://glama.ai/mcp/servers/Kelin-Studio/viza-mcp/badges/score.svg" alt="Glama score"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.it.viza/mcp"><img src="https://img.shields.io/badge/MCP_Registry-com.it.viza%2Fmcp-03346C" alt="Official MCP Registry"></a>
   <a href="https://github.com/Kelin-Studio/viza-mcp/releases"><img src="https://img.shields.io/github/v/release/Kelin-Studio/viza-mcp?color=03346C" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-03346C" alt="MIT licence"></a>
