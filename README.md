@@ -121,6 +121,7 @@ The plugin files are licensed under [MIT](LICENSE). That licence does not cover 
 </p>
 
 <p align="center">
+  <a href="https://github.com/groovesheet/groovesheet-mcp">GrooveSheet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/hsauto-mcp">HS Auto</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/volumet-mcp">Volumet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/chatfairy-mcp">ChatFairy</a> &nbsp;&middot;&nbsp;
@@ -128,6 +129,9 @@ The plugin files are licensed under [MIT](LICENSE). That licence does not cover 
   <a href="https://github.com/Kelin-Studio/makanbox-mcp">Makan Box</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/nus-mcp">NUS Maps</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/onehub-mcp">Onehub</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/eacpainting-mcp">EAC Painting</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/yuhome-mcp">YU HOME</a> &nbsp;&middot;&nbsp;
   <b>VIZA</b>
 </p>
 
